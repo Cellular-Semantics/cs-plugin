@@ -32,9 +32,9 @@ test = [
 cs-plugin = "cs_plugin.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/ubyndr/cs-plugin"
-Repository = "https://github.com/ubyndr/cs-plugin"
-Issues = "https://github.com/ubyndr/cs-plugin/issues"
+Homepage = "https://github.com/Cellular-Semantics/cs-plugin"
+Repository = "https://github.com/Cellular-Semantics/cs-plugin"
+Issues = "https://github.com/Cellular-Semantics/cs-plugin/issues"
 
 [build-system]
 requires = ["setuptools>=68.0"]

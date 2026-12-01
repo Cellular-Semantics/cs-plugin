@@ -64,7 +64,7 @@ first upload, which also reserves the name:
 |---|---|---|
 | Page | https://test.pypi.org/manage/account/publishing/ | https://pypi.org/manage/account/publishing/ |
 | PyPI project name | `cs-plugin` | `cs-plugin` |
-| Owner | `ubyndr` | `ubyndr` |
+| Owner | `Cellular-Semantics` | `Cellular-Semantics` |
 | Repository name | `cs-plugin` | `cs-plugin` |
 | Workflow name | `publish.yml` | `publish.yml` |
 | Environment name | `testpypi` | `pypi` |

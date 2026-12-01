@@ -10,9 +10,9 @@ name: publish
 #
 # No tokens: both indexes trust this workflow file through OIDC ("trusted
 # publishing"). Each needs a trusted publisher registered once, with owner
-# ubyndr, repository cs-plugin, workflow publish.yml, and environment
-# `testpypi` or `pypi`. One workflow file for both triggers, because a trusted
-# publisher names exactly one workflow file.
+# Cellular-Semantics, repository cs-plugin, workflow publish.yml, and
+# environment `testpypi` or `pypi`. One workflow file for both triggers,
+# because a trusted publisher names exactly one workflow file.
 
 on:
   workflow_run:
